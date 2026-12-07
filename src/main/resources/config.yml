@@ -1,0 +1,15 @@
+# ModSpawn: true = mobs spawn normally, false = natural/spawner spawns are cancelled.
+modspawn: true
+
+# Hours a player listing stays up. Expired items are returned to the seller.
+listing-hours: 48
+max-listings-per-player: 20
+max-price: 1000000000000000
+
+# Server market: every item in prices.txt is listed at that price, shuffled on each /ah.
+market:
+  seller-name: "Chợ Server"
+  min-hours: 6
+  max-hours: 48
+  # A bought market item comes back after this many minutes.
+  restock-minutes: 5

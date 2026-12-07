@@ -1,0 +1,27 @@
+name: AHPlugin
+version: 1.0.0
+main: me.ahplugin.Main
+api-version: '1.20'
+depend: [Vault]
+description: Auction House (/ah), /fastbuy and /modspawn.
+commands:
+  ah:
+    description: Open the Auction House, or sell the item in your hand
+    usage: /ah [sell <price>]
+    aliases: [auctionhouse]
+    permission: ahplugin.use
+  fastbuy:
+    description: Buy items up to this price without the confirm screen
+    usage: /fastbuy <amount|off>
+    permission: ahplugin.use
+  modspawn:
+    description: Turn mob spawning on or off
+    usage: /modspawn <on|off>
+    permission: ahplugin.modspawn
+permissions:
+  ahplugin.use:
+    description: Use /ah and /fastbuy
+    default: true
+  ahplugin.modspawn:
+    description: Use /modspawn
+    default: op
